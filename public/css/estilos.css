@@ -1,0 +1,47 @@
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #111827, #1d4ed8, #9333ea);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card-custom {
+    border: none;
+    border-radius: 22px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+.btn-gradient {
+    background: linear-gradient(90deg, #2563eb, #9333ea);
+    color: white;
+    border: none;
+    border-radius: 12px;
+}
+
+.btn-gradient:hover {
+    color: white;
+    opacity: 0.9;
+}
+
+.table {
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.badge-admin {
+    background: #9333ea;
+}
+
+.badge-user {
+    background: #2563eb;
+}
+
+.nav-title {
+    color: white;
+    font-weight: bold;
+}
+
+.glass {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+}
